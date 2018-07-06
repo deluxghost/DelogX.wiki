@@ -13,7 +13,7 @@ Then execute this command:
 delogx init
 ```
 
-and follow the instructions to finish initializing.
+and follow the instructions to finish the initialization.
 
 ## Deployment
 
