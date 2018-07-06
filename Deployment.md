@@ -14,3 +14,11 @@ delogx init
 ```
 
 and follow the instructions to finish initializing.
+
+## Deployment
+
+### Deploy on Apache 2 (mod_wsgi)
+
+### Deploy in a WSGI container
+
+### Deploy behind Nginx proxy
